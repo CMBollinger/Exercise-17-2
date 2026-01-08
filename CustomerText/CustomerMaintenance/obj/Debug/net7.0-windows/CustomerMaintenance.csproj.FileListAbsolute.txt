@@ -1,0 +1,17 @@
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.exe
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.deps.json
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.runtimeconfig.json
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.dll
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.pdb
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.frmAddCustomer.resources
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.frmCustomer.resources
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.csproj.GenerateResource.cache
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.AssemblyInfoInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.AssemblyInfo.cs
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.csproj.CoreCompileInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.dll
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\refint\CustomerMaintenance.dll
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.pdb
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.genruntimeconfig.cache
+C:\Users\cmbollinger1s\Desktop\C#\ExStarts\ch17\CustomerText\CustomerMaintenance\obj\Debug\net7.0-windows\ref\CustomerMaintenance.dll
